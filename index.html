@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wyf 的个人主页</title>
+  <style>
+    :root { color-scheme: dark; font-family: Inter, "Microsoft YaHei", sans-serif; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; color: #edf2ff; background: radial-gradient(circle at top right, #3a2870, transparent 42%), #101322; }
+    main { width: min(960px, 92%); margin: auto; padding: 72px 0 48px; }
+    .tag { color: #9daeff; letter-spacing: .16em; text-transform: uppercase; font-size: .78rem; }
+    h1 { font-size: clamp(2.6rem, 8vw, 5.8rem); line-height: .98; max-width: 760px; margin: 18px 0 24px; }
+    .lead { max-width: 620px; color: #bdc5dc; font-size: 1.15rem; line-height: 1.8; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-top: 52px; }
+    .card { padding: 24px; border: 1px solid #2c3451; border-radius: 20px; background: #171b2b; }
+    .card h2 { margin-top: 0; font-size: 1.1rem; }
+    .card p { color: #aeb7d0; line-height: 1.7; }
+    a { color: #aebeff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 64px; color: #7e89a8; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="tag">Personal homepage · 2026</div>
+    <h1>你好，我是 Wyf。</h1>
+    <p class="lead">这是我的个人主页，也是我学习人工智能、网页制作和大模型工具的第一个小作品。很高兴在这里记录每一次尝试。</p>
+    <section class="grid">
+      <article class="card"><h2>我正在学习</h2><p>大模型应用、网页基础、GitHub 协作，以及如何把作品发布到网上。</p></article>
+      <article class="card"><h2>我的小项目</h2><p>从一个简单的个人主页开始，逐步练习把想法变成可以访问的网页。</p></article>
+      <article class="card"><h2>找到我</h2><p><a href="https://github.com/Wyf-i/homework" target="_blank" rel="noreferrer">GitHub · Wyf-i/homework</a></p></article>
+    </section>
+    <footer>Built with curiosity · Deployed with Vercel</footer>
+  </main>
+</body>
+</html>
